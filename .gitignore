@@ -1,0 +1,19 @@
+
+# Build files
+build/
+cmake-build-*/
+
+# Temporary files
+*.tmp
+*.o
+*.a
+*.out
+
+# Generated database files
+data/*.txt
+data/*.db
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
