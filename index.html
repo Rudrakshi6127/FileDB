@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileDB | File-Based Database System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #10141c;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 25px 8%;
+            background: #171e2b;
+            border-bottom: 1px solid #303b4d;
+        }
+
+        header h2 {
+            color: #d6b66a;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #d6b66a;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+            color: #b5c0d0;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            margin: 8px;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            background: #d6b66a;
+            color: #10141c;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        section h2 {
+            color: #d6b66a;
+            margin-bottom: 25px;
+            font-size: 27px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a2331;
+            border: 1px solid #303b4d;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #e5c77d;
+        }
+
+        .card p, li {
+            color: #b5c0d0;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        .tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tech span {
+            padding: 9px 16px;
+            background: #1a2331;
+            border: 1px solid #46536a;
+            border-radius: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #171e2b;
+            color: #9ca9ba;
+            border-top: 1px solid #303b4d;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>FileDB</h2>
+</header>
+
+<div class="hero">
+    <h1>File-Based <span>Database System</span></h1>
+
+    <p>
+        A C++17 project demonstrating persistent record storage,
+        CRUD operations, record indexing, searching, serialization,
+        file handling and basic concurrency control.
+    </p>
+
+    <div class="buttons">
+        <a href="https://github.com/Rudrakshi6127/FileDB"
+           target="_blank">View GitHub Repository</a>
+
+        <a href="https://github.com/Rudrakshi6127/FileDB/blob/main/docs/documentation.md"
+           target="_blank">Technical Documentation</a>
+    </div>
+</div>
+
+<section>
+    <h2>Project Overview</h2>
+    <p>
+        FileDB is a student-record management application that
+        stores data in local files. It provides an interactive
+        command-line interface for managing records and preserves
+        information between application sessions.
+    </p>
+</section>
+
+<section>
+    <h2>Core Features</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>CRUD Operations</h3>
+            <p>Create, read, update and delete student records.</p>
+        </div>
+
+        <div class="card">
+            <h3>Persistent Storage</h3>
+            <p>Store records in files and load them when the application restarts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Record Indexing</h3>
+            <p>Use an unordered map for efficient ID-based record lookup.</p>
+        </div>
+
+        <div class="card">
+            <h3>Serialization</h3>
+            <p>Convert records into a storable text format and restore them.</p>
+        </div>
+
+        <div class="card">
+            <h3>Concurrency</h3>
+            <p>Use mutex-based synchronization for threads sharing one database instance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Automated Testing</h3>
+            <p>Test database operations, persistence and concurrent record creation.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Technologies Used</h2>
+
+    <div class="tech">
+        <span>C++17</span>
+        <span>STL</span>
+        <span>CMake</span>
+        <span>File I/O</span>
+        <span>Multithreading</span>
+        <span>Git</span>
+        <span>GitHub</span>
+    </div>
+</section>
+
+<section>
+    <h2>Project Architecture</h2>
+
+    <div class="card">
+        <ul>
+            <li><b>include/</b> — Header files and class declarations</li>
+            <li><b>src/</b> — Database and file management implementation</li>
+            <li><b>tests/</b> — Automated unit tests</li>
+            <li><b>examples/</b> — Usage demonstration</li>
+            <li><b>docs/</b> — Technical documentation</li>
+            <li><b>data/</b> — Database storage directory</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Testing Results</h2>
+
+    <div class="card">
+        <h3>13 Tests Passed · 0 Failed</h3>
+        <p>
+            The automated test suite covers initialization,
+            CRUD operations, duplicate ID rejection, searching,
+            persistence after reopening and concurrent record creation.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>FileDB — C++17 File-Based Database System</p>
+    <p>Developed as an internship project.</p>
+</footer>
+
+</body>
+</html>
